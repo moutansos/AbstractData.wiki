@@ -1,3 +1,4 @@
 - [Home](https://github.com/moutansos/AbstractData/wiki)  
 - Data Sources
-  - [CSV Files](https://github.com/moutansos/AbstractData/wiki/CSV-File)
+  - [CSV File](https://github.com/moutansos/AbstractData/wiki/CSV-File)
+  - [Excel File](https://github.com/moutansos/AbstractData/wiki/Excel-File)
