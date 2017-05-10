@@ -2,3 +2,4 @@
 - Data Sources
   - [CSV File](https://github.com/moutansos/AbstractData/wiki/CSV-File)
   - [Excel File](https://github.com/moutansos/AbstractData/wiki/Excel-File)
+  - [SQL Server Database](https://github.com/moutansos/AbstractData/wiki/SQL-Server-Database)
